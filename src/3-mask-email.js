@@ -1,5 +1,11 @@
 const maskEmail = (email) => {
-
+  const start1 = email.slice(0, email.indexOf('@'));
+  const end = email.slice(email.indexOf('@'));
+  let start2 = start1.trim()
+  if (start2.length <= 2){
+    return email;
+  };
+  return `${start2[0]}***${end}`
 }
 
 console.log(maskEmail("maya.rodriguez@example.com"));
